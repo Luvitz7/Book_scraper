@@ -1,4 +1,4 @@
-# WebScraping
+# Book scraper
 
 Proyecto en Python para extraer libros desde [Books to Scrape](https://books.toscrape.com/) y exportar la informacion a un archivo CSV.
 
